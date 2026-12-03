@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORTE AI — Inteligência Artificial &amp; Business Intelligence</title>
+  <meta
+    name="description"
+    content="NORTE AI transforma operações empresariais com automação inteligente, sistemas sob medida, Business Intelligence e inteligência estratégica. Tecnologia. Estratégia. Resultado."
+  />
+
+  <!-- Favicon oficial NORTE -->
+  <link rel="icon" type="image/svg+xml" href="assets/svg/simbolo-forest.svg" />
+
+  <!-- Google Fonts oficiais do Manual de Identidade Visual v2.0 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Michroma&family=Montserrat:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de progresso discreta -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navegação Principal -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-lockup" aria-label="NORTE AI — Início">
+        <svg class="brand-symbol" viewBox="0 0 339 262" fill="none" aria-hidden="true">
+          <path fill="#344B42" d="M 0.00 11.00 A 11 11 0 0 1 11.00 0.00 L 103.44 0.00 A 11 11 0 0 1 111.22 3.22 L 335.78 227.78 A 11 11 0 0 1 339.00 235.56 L 339.00 251.00 A 11 11 0 0 1 328.00 262.00 L 241.56 262.00 A 11 11 0 0 1 233.78 258.78 L 126.78 151.78 A 11 11 0 0 0 108.00 159.56 L 108.00 251.00 A 11 11 0 0 1 97.00 262.00 L 11.00 262.00 A 11 11 0 0 1 0.00 251.00 Z"/>
+          <path fill="#344B42" d="M 207.78 18.78 A 11 11 0 0 1 215.56 0.00 L 328.00 0.00 A 11 11 0 0 1 339.00 11.00 L 339.00 123.44 A 11 11 0 0 1 320.22 131.22 Z"/>
+        </svg>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-wordmark">
+          <span class="brand-name">NORTE</span>
+          <span class="brand-descriptor">AI &amp; BUSINESS INTELLIGENCE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#desafio" class="nav-link">O Desafio</a>
+        <a href="#capacidades" class="nav-link">Capacidades</a>
+        <a href="#solucoes" class="nav-link">Soluções</a>
+        <a href="#evidencias" class="nav-link">Cenário</a>
+        <a href="#metodo" class="nav-link">Método</a>
+        <a href="#quem-somos" class="nav-link">Quem Somos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#diagnostico" class="btn btn-primary btn-sm">Agendar Diagnóstico</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Mobile -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#desafio" class="mobile-link">O Desafio</a>
+        <a href="#capacidades" class="mobile-link">Capacidades</a>
+        <a href="#solucoes" class="mobile-link">Soluções</a>
+        <a href="#evidencias" class="mobile-link">Cenário</a>
+        <a href="#metodo" class="mobile-link">Método</a>
+        <a href="#quem-somos" class="mobile-link">Quem Somos</a>
+        <a href="#diagnostico" class="btn btn-primary btn-block">Solicitar Diagnóstico Estratégico</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO: TELA DE ABERTURA (CHARCOAL + NATUREZA NOTURNA)
+         ========================================================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-north-road.jpg"
+          alt="Estrada sinuosa iluminada em montanha noturna com floresta escura"
+          class="hero-bg-img"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-topbar">
+          <span class="eyebrow-tag">
+            <span class="forest-marker" aria-hidden="true"></span>
+            UMA NOVA PERSPECTIVA EMPRESARIAL
+          </span>
+          <span class="hero-index">NORTE AI · DIREÇÃO ESTRATÉGICA</span>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Sua empresa dispõe de toda a inteligência necessária para tomar as melhores decisões?
+          </h1>
+
+          <p class="hero-lead">
+            Projetamos a arquitetura que integra seus sistemas, automatiza rotinas operacionais com
+            Inteligência Artificial e consolida indicadores em tempo real — transformando dados
+            dispersos em clareza gerencial e vantagem competitiva.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#diagnostico" class="btn btn-primary btn-lg">
+              Solicitar Diagnóstico Estratégico
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a href="#solucoes" class="btn btn-ghost btn-lg">Explorar Frentes de Atuação</a>
+          </div>
+        </div>
+
+        <div class="hero-footer-bar">
+          <div class="signature-strip" aria-label="Pilares conceituais">
+            <span>TECNOLOGIA</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span>ESTRATÉGIA</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span>RESULTADO</span>
+          </div>
+
+          <div class="hero-summary-pills">
+            <div class="summary-item">
+              <span class="summary-label">INTEGRAÇÃO</span>
+              <span class="summary-value">Sistemas e bases conectados</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">AUTOMAÇÃO</span>
+              <span class="summary-value">Agentes e fluxos sob medida</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">VISIBILIDADE</span>
+              <span class="summary-value">BI executivo em tempo real</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 01: DESAFIOS DA GESTÃO (COMPARADOR INTERATIVO)
+         ========================================================= -->
+    <section class="section section-charcoal" id="desafio">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>01 · A COMPLEXIDADE DA GESTÃO</span>
+            </div>
+            <h2 class="section-title">
+              Gerenciar uma empresa exige mais do que acompanhar resultados. Exige compreender o que os produz.
+            </h2>
+          </div>
+          <p class="section-header-aside">
+            A ausência de integração entre informações custa tanto quanto uma operação ineficiente.
+          </p>
+        </div>
+
+        <div class="challenge-grid">
+          <!-- Narrativa editorial -->
+          <div class="challenge-copy reveal">
+            <p class="body-lg">
+              Em grande parte das organizações, dados financeiros, comerciais e operacionais
+              permanecem isolados entre ERPs, CRMs, planilhas paralelas e ferramentas departamentais.
+            </p>
+            <p class="body-md">
+              Quando cada área opera com uma versão diferente dos números, a diretoria gasta tempo
+              conciliando relatórios em vez de agir sobre gargalos. Decisões estratégicas passam a
+              depender de leitura retrospectiva — nunca em tempo real.
+            </p>
+
+            <div class="callout-forest">
+              <span class="callout-bar" aria-hidden="true"></span>
+              <p>
+                <strong>Uma gestão de excelência começa com uma visão precisa da própria empresa.</strong>
+                Unificamos a operação para que cada número tenha origem rastreável e cada processo
+                tenha ritmo previsível.
+              </p>
+            </div>
+
+            <div class="symptom-list">
+              <div class="symptom-item">
+                <span class="symptom-code">SINTOMA 01</span>
+                <p>Horas da equipe consumidas em extração manual e cruzamento de planilhas.</p>
+              </div>
+              <div class="symptom-item">
+                <span class="symptom-code">SINTOMA 02</span>
+                <p>Gargalos operacionais percebidos apenas no fechamento mensal.</p>
+              </div>
+              <div class="symptom-item">
+                <span class="symptom-code">SINTOMA 03</span>
+                <p>Sistemas que não conversam entre vendas, estoque, entrega e financeiro.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Simulador Interativo: Operação Fragmentada vs Arquitetura NORTE -->
+          <div class="architecture-panel reveal" aria-label="Comparador de Arquitetura Operacional">
+            <div class="panel-top">
+              <div class="panel-title-group">
+                <span class="forest-marker" aria-hidden="true"></span>
+                <span class="panel-eyebrow">DIAGNÓSTICO DE ARQUITETURA</span>
+              </div>
+              <div class="mode-switch" role="tablist" aria-label="Estado da operação">
+                <button
+                  type="button"
+                  class="mode-btn is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-arch-mode="fragmented"
+                >
+                  Operação Fragmentada
+                </button>
+                <button
+                  type="button"
+                  class="mode-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-arch-mode="integrated"
+                >
+                  Arquitetura NORTE
+                </button>
+              </div>
+            </div>
+
+            <div class="arch-stage" id="archStage" data-mode="fragmented">
+              <!-- Diagrama SVG dinâmico estilo manual técnico NORTE -->
+              <div class="arch-diagram">
+                <div class="arch-nodes-row">
+                  <div class="arch-node">
+                    <span class="node-tag">COMERCIAL</span>
+                    <span class="node-name">CRM &amp; Propostas</span>
+                  </div>
+                  <div class="arch-node">
+                    <span class="node-tag">FINANCEIRO</span>
+                    <span class="node-name">ERP &amp; Bancos</span>
+                  </div>
+                  <div class="arch-node">
+                    <span class="node-tag">OPERAÇÃO</span>
+                    <span class="node-name">Planilhas &amp; Fluxos</span>
+                  </div>
+                </div>
+
+                <div class="arch-connectors" aria-hidden="true">
+                  <span class="conn-line conn-1"></span>
+                  <span class="conn-line conn-2"></span>
+                  <span class="conn-line conn-3"></span>
+                </div>
+
+                <div class="arch-core-box" id="archCoreBox">
+                  <span class="core-badge" id="archCoreBadge">SEM INTEGRAÇÃO CENTRAL</span>
+                  <h3 class="core-title" id="archCoreTitle">Silos de Dados &amp; Retrabalho Manual</h3>
+                  <p class="core-desc" id="archCoreDesc">
+                    Informações circulam por e-mail e planilhas desconectadas. Indicadores chegam
+                    com atraso e dependem de consolidação humana.
+                  </p>
+                </div>
+
+                <div class="arch-metrics-row">
+                  <div class="arch-metric">
+                    <span class="metric-label">CONFIABILIDADE DO DADO</span>
+                    <span class="metric-val" id="archMetric1">Parcial / Divergente</span>
+                  </div>
+                  <div class="arch-metric">
+                    <span class="metric-label">VELOCIDADE DE DECISÃO</span>
+                    <span class="metric-val" id="archMetric2">Reativa (D+15 / D+30)</span>
+                  </div>
+                  <div class="arch-metric">
+                    <span class="metric-label">EXECUÇÃO OPERACIONAL</span>
+                    <span class="metric-val" id="archMetric3">Manual e repetitiva</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 02: O POTENCIAL DA IA (6 CAPACIDADES + APLICAÇÃO PRÁTICA)
+         ========================================================= -->
+    <section class="section section-deep" id="capacidades">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>02 · IA E NEGÓCIOS</span>
+            </div>
+            <h2 class="section-title">
+              E se a tecnologia pudesse compreender sua operação, executar processos e ampliar sua capacidade de gestão?
+            </h2>
+          </div>
+          <p class="section-header-aside">
+            Mais do que incorporar ferramentas isoladas, trata-se de aprimorar a arquitetura
+            operacional e gerencial da empresa.
+          </p>
+        </div>
+
+        <!-- Seletor de Setor / Contexto para concretizar as 6 capacidades -->
+        <div class="dept-filter-bar" role="tablist" aria-label="Filtrar aplicações por área">
+          <span class="filter-label">VER APLICAÇÕES NA ÁREA:</span>
+          <button type="button" class="dept-tab is-active" role="tab" aria-selected="true" data-dept="geral">Visão Geral</button>
+          <button type="button" class="dept-tab" role="tab" aria-selected="false" data-dept="operacoes">Operações</button>
+          <button type="button" class="dept-tab" role="tab" aria-selected="false" data-dept="financeiro">Financeiro</button>
+          <button type="button" class="dept-tab" role="tab" aria-selected="false" data-dept="comercial">Comercial</button>
+          <button type="button" class="dept-tab" role="tab" aria-selected="false" data-dept="diretoria">Diretoria</button>
+        </div>
+
+        <div class="capabilities-grid" id="capabilitiesGrid">
+          <article class="cap-card reveal" data-cap="01">
+            <div class="cap-head">
+              <span class="cap-num">01</span>
+              <span class="cap-tag" data-cap-tag>AUTOMAÇÃO</span>
+            </div>
+            <h3 class="cap-title">Automatizar fluxos operacionais e administrativos</h3>
+            <p class="cap-example" data-cap-desc>
+              Agentes inteligentes e automações executam triagem de solicitações, lançamentos,
+              conferências e rotinas repetitivas com rastreabilidade completa.
+            </p>
+          </article>
+
+          <article class="cap-card reveal" data-cap="02">
+            <div class="cap-head">
+              <span class="cap-num">02</span>
+              <span class="cap-tag" data-cap-tag>INTEGRAÇÃO</span>
+            </div>
+            <h3 class="cap-title">Integrar sistemas, plataformas e bases de dados</h3>
+            <p class="cap-example" data-cap-desc>
+              Conectamos ERP, CRM, gateways financeiros, planilhas legadas e APIs externas em uma
+              camada única de dados confiável.
+            </p>
+          </article>
+
+          <article class="cap-card reveal" data-cap="03">
+            <div class="cap-head">
+              <span class="cap-num">03</span>
+              <span class="cap-tag" data-cap-tag>ENGENHARIA</span>
+            </div>
+            <h3 class="cap-title">Desenvolver aplicações personalizadas para necessidades específicas</h3>
+            <p class="cap-example" data-cap-desc>
+              Quando softwares de prateleira engessam o processo, criamos sistemas internos,
+              portais e ferramentas sob medida para a regra do seu negócio.
+            </p>
+          </article>
+
+          <article class="cap-card reveal" data-cap="04">
+            <div class="cap-head">
+              <span class="cap-num">04</span>
+              <span class="cap-tag" data-cap-tag>BUSINESS INTELLIGENCE</span>
+            </div>
+            <h3 class="cap-title">Consolidar indicadores e gerar visibilidade gerencial</h3>
+            <p class="cap-example" data-cap-desc>
+              Painéis executivos atualizados automaticamente substituem dezenas de planilhas,
+              evidenciando margens, custos, prazos e gargalos.
+            </p>
+          </article>
+
+          <article class="cap-card reveal" data-cap="05">
+            <div class="cap-head">
+              <span class="cap-num">05</span>
+              <span class="cap-tag" data-cap-tag>ANÁLISE AVANÇADA</span>
+            </div>
+            <h3 class="cap-title">Analisar informações e identificar padrões e oportunidades</h3>
+            <p class="cap-example" data-cap-desc>
+              Modelos analíticos detectam desvios de custo, sazonalidades, risco de ruptura ou
+              oportunidades ocultas no histórico da empresa.
+            </p>
+          </article>
+
+          <article class="cap-card reveal" data-cap="06">
+            <div class="cap-head">
+              <span class="cap-num">06</span>
+              <span class="cap-tag" data-cap-tag>ESTRATÉGIA</span>
+            </div>
+            <h3 class="cap-title">Apoiar decisões estratégicas com maior precisão e agilidade</h3>
+            <p class="cap-example" data-cap-desc>
+              Simulações de cenário e leitura executiva assistida por IA dão segurança à liderança
+              para alocar recursos e escalar com controle.
+            </p>
+          </article>
+        </div>
+
+        <div class="thesis-banner reveal">
+          <div class="thesis-marker" aria-hidden="true"></div>
+          <p>
+            Mais do que incorporar tecnologia, trata-se de aprimorar a arquitetura operacional e
+            gerencial da empresa.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 03: NOSSAS 4 FRENTES DE ATUAÇÃO + PREVIEW DO SISTEMA
+         ========================================================= -->
+    <section class="section section-charcoal" id="solucoes">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>03 · SOLUÇÕES EMPRESARIAIS</span>
+            </div>
+            <h2 class="section-title">
+              Desenvolvemos inteligência para toda a estrutura empresarial.
+            </h2>
+          </div>
+          <p class="section-header-aside">
+            Quatro frentes complementares que podem ser contratadas de forma modular ou como um
+            ecossistema integrado.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">01</span>
+              <span class="pillar-pill">EFICIÊNCIA OPERACIONAL</span>
+            </div>
+            <h3 class="pillar-title">Automação e Operações</h3>
+            <p class="pillar-desc">
+              Automação de processos, agentes inteligentes, integração de plataformas e otimização
+              de fluxos operacionais.
+            </p>
+            <div class="pillar-details">
+              <span class="details-heading">O QUE ENTREGAMOS</span>
+              <ul>
+                <li>Agentes de IA conectados ao atendimento, triagem e backoffice</li>
+                <li>Orquestração via APIs entre ERP, CRM, WhatsApp e financeiro</li>
+                <li>Eliminação de digitação manual, conferências e filas paradas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">02</span>
+              <span class="pillar-pill">SOFTWARE SOB MEDIDA</span>
+            </div>
+            <h3 class="pillar-title">Sistemas e Desenvolvimento</h3>
+            <p class="pillar-desc">
+              Aplicações personalizadas, sistemas internos, ferramentas de gestão e soluções
+              tecnológicas desenvolvidas para demandas específicas.
+            </p>
+            <div class="pillar-details">
+              <span class="details-heading">O QUE ENTREGAMOS</span>
+              <ul>
+                <li>Plataformas web internas e portais para clientes ou parceiros</li>
+                <li>Módulos operacionais ajustados às regras reais da sua empresa</li>
+                <li>Arquitetura escalável, segura e sem dependência de planilhas frágeis</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">03</span>
+              <span class="pillar-pill">BUSINESS INTELLIGENCE</span>
+            </div>
+            <h3 class="pillar-title">Inteligência Gerencial</h3>
+            <p class="pillar-desc">
+              Dashboards executivos, indicadores de desempenho, consolidação de dados, análises
+              financeiras e visibilidade operacional.
+            </p>
+            <div class="pillar-details">
+              <span class="details-heading">O QUE ENTREGAMOS</span>
+              <ul>
+                <li>Data Hub centralizado com atualização automática programada</li>
+                <li>DRE gerencial, fluxo de caixa, margem por unidade e KPIs de área</li>
+                <li>Painéis limpos, rápidos e acessíveis à diretoria e gestores</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">04</span>
+              <span class="pillar-pill">DECISÃO EXECUTIVA</span>
+            </div>
+            <h3 class="pillar-title">Inteligência Estratégica</h3>
+            <p class="pillar-desc">
+              Análise de cenários, identificação de oportunidades, interpretação de dados e suporte
+              à tomada de decisões.
+            </p>
+            <div class="pillar-details">
+              <span class="details-heading">O QUE ENTREGAMOS</span>
+              <ul>
+                <li>Previsão de demanda, projeção de caixa e detecção de anomalias</li>
+                <li>Assistentes analíticos para consulta direta aos dados da empresa</li>
+                <li>Diagnósticos recorrentes para direcionar expansão e rentabilidade</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Painel Demonstrativo Interativo NORTE BI & Ops -->
+        <div class="showcase-console reveal">
+          <div class="console-header">
+            <div class="console-brand">
+              <svg width="22" height="17" viewBox="0 0 339 262" fill="none" aria-hidden="true">
+                <path fill="#344B42" d="M 0.00 11.00 A 11 11 0 0 1 11.00 0.00 L 103.44 0.00 A 11 11 0 0 1 111.22 3.22 L 335.78 227.78 A 11 11 0 0 1 339.00 235.56 L 339.00 251.00 A 11 11 0 0 1 328.00 262.00 L 241.56 262.00 A 11 11 0 0 1 233.78 258.78 L 126.78 151.78 A 11 11 0 0 0 108.00 159.56 L 108.00 251.00 A 11 11 0 0 1 97.00 262.00 L 11.00 262.00 A 11 11 0 0 1 0.00 251.00 Z"/>
+                <path fill="#344B42" d="M 207.78 18.78 A 11 11 0 0 1 215.56 0.00 L 328.00 0.00 A 11 11 0 0 1 339.00 11.00 L 339.00 123.44 A 11 11 0 0 1 320.22 131.22 Z"/>
+              </svg>
+              <span>ARQUITETURA EM PRODUÇÃO · PREVIEW INTERATIVO</span>
+            </div>
+            <div class="console-tabs" role="tablist" aria-label="Visões do sistema NORTE">
+              <button type="button" class="console-tab is-active" role="tab" aria-selected="true" data-view="exec">Visão Executiva (BI)</button>
+              <button type="button" class="console-tab" role="tab" aria-selected="false" data-view="auto">Automação &amp; Agentes</button>
+              <button type="button" class="console-tab" role="tab" aria-selected="false" data-view="strat">Projeção Estratégica</button>
+            </div>
+          </div>
+
+          <div class="console-body" id="consoleBody">
+            <!-- Preenchido e atualizado dinamicamente por script.js com fallback inicial já renderizado -->
+            <div class="console-kpis">
+              <div class="kpi-box">
+                <span class="kpi-label">MARGEM OPERACIONAL CONSOLIDADA</span>
+                <strong class="kpi-num" id="kpiVal1">24,8%</strong>
+                <span class="kpi-delta" id="kpiSub1">+3,2 p.p. após eliminação de retrabalho</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">FONTES SINCRONIZADAS</span>
+                <strong class="kpi-num" id="kpiVal2">07 sistemas</strong>
+                <span class="kpi-delta" id="kpiSub2">ERP, CRM, Bancos e Operação em base única</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">HORAS LIBERADAS / MÊS</span>
+                <strong class="kpi-num" id="kpiVal3">186 h</strong>
+                <span class="kpi-delta" id="kpiSub3">Rotinas executadas por fluxos automatizados</span>
+              </div>
+            </div>
+
+            <div class="console-visual-grid">
+              <div class="console-chart-card">
+                <div class="chart-card-head">
+                  <span id="chartTitle">Evolução de Eficiência &amp; Visibilidade Gerencial</span>
+                  <span class="chart-badge" id="chartBadge">EXEMPLO ILUSTRATIVO</span>
+                </div>
+                <svg class="norte-chart" id="norteChart" viewBox="0 0 540 170" fill="none" aria-label="Gráfico demonstrativo NORTE AI">
+                  <!-- Grid lines -->
+                  <line x1="0" y1="30" x2="540" y2="30" stroke="rgba(165,165,160,0.14)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="75" x2="540" y2="75" stroke="rgba(165,165,160,0.14)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="120" x2="540" y2="120" stroke="rgba(165,165,160,0.14)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="155" x2="540" y2="155" stroke="rgba(165,165,160,0.28)"/>
+                  <!-- Area + line rendered dynamically -->
+                  <path id="chartArea" d="M 20 135 L 110 124 L 200 112 L 290 88 L 380 62 L 470 42 L 520 28 L 520 155 L 20 155 Z" fill="rgba(52, 75, 66, 0.35)"/>
+                  <path id="chartLine" d="M 20 135 L 110 124 L 200 112 L 290 88 L 380 62 L 470 42 L 520 28" stroke="#E8E5DE" stroke-width="2.5"/>
+                  <g id="chartDots" fill="#344B42" stroke="#E8E5DE" stroke-width="2">
+                    <circle cx="20" cy="135" r="4"/>
+                    <circle cx="110" cy="124" r="4"/>
+                    <circle cx="200" cy="112" r="4"/>
+                    <circle cx="290" cy="88" r="4"/>
+                    <circle cx="380" cy="62" r="4"/>
+                    <circle cx="470" cy="42" r="4"/>
+                    <circle cx="520" cy="28" r="4"/>
+                  </g>
+                </svg>
+                <div class="chart-axis-labels" id="chartAxis">
+                  <span>Mês 01</span><span>Mês 02</span><span>Mês 03</span><span>Mês 04</span><span>Mês 05</span><span>Mês 06</span>
+                </div>
+              </div>
+
+              <div class="console-stream-card">
+                <div class="chart-card-head">
+                  <span id="streamTitle">Fluxo Conectado em Execução</span>
+                </div>
+                <ul class="stream-list" id="streamList">
+                  <li>
+                    <span class="stream-status">ATIVO</span>
+                    <div>
+                      <strong>Conciliação Financeira Automatizada</strong>
+                      <span>ERP sincronizado com extratos bancários em D+0</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="stream-status">ATIVO</span>
+                    <div>
+                      <strong>Painel de Margem por Centro de Custo</strong>
+                      <span>Atualização horária sem intervenção em planilhas</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="stream-status">ATIVO</span>
+                    <div>
+                      <strong>Alerta Preditivo de Gargalo Operacional</strong>
+                      <span>Notificação automática para liderança acima do limite</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 04: O CENÁRIO JÁ MUDOU (QUEBRA EDITORIAL EM BONE #E8E5DE)
+         ========================================================= -->
+    <section class="section section-bone" id="evidencias">
+      <div class="container">
+        <div class="section-header-row bone-header">
+          <div>
+            <div class="section-kicker kicker-dark">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>04 · INTELIGÊNCIA ARTIFICIAL · O CENÁRIO JÁ MUDOU</span>
+            </div>
+            <h2 class="section-title title-dark">
+              A inteligência artificial deixou de ser uma perspectiva tecnológica. Tornou-se uma variável competitiva.
+            </h2>
+          </div>
+        </div>
+
+        <div class="evidence-cards">
+          <article class="evidence-card reveal">
+            <div class="evidence-stat" data-count-target="88" data-count-suffix="%">88%</div>
+            <div class="evidence-content">
+              <p class="evidence-text">
+                Das organizações pesquisadas pela McKinsey em 2025 relataram utilizar inteligência
+                artificial regularmente em pelo menos uma função empresarial.
+              </p>
+              <span class="evidence-source">McKinsey &amp; Company · The State of AI 2025</span>
+            </div>
+          </article>
+
+          <article class="evidence-card reveal">
+            <div class="evidence-stat" data-count-prefix="+" data-count-target="14" data-count-suffix="%">+14%</div>
+            <div class="evidence-content">
+              <p class="evidence-text">
+                De produtividade média entre profissionais de atendimento que utilizaram assistência
+                de IA, em estudo com 5.179 trabalhadores.
+              </p>
+              <span class="evidence-source">NBER · Generative AI at Work, 2023</span>
+            </div>
+          </article>
+
+          <article class="evidence-card reveal">
+            <div class="evidence-stat" data-count-prefix="+" data-count-target="25.1" data-count-decimal="1" data-count-suffix="%">+25,1%</div>
+            <div class="evidence-content">
+              <p class="evidence-text">
+                De velocidade na execução de tarefas em um experimento com consultores utilizando
+                inteligência artificial.
+              </p>
+              <span class="evidence-source">Harvard Business School e BCG, 2023</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="bone-conclusion reveal">
+          <p class="bone-thesis">
+            O diferencial competitivo não está simplesmente em adotar inteligência artificial, mas em
+            saber incorporá-la à estratégia e à estrutura de cada organização.
+          </p>
+          <p class="bone-disclaimer">
+            Estudos realizados em contextos específicos. Os resultados não representam garantias de
+            desempenho para outras organizações.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 05: MÉTODO DE TRABALHO (COMO CONSTRUÍMOS)
+         ========================================================= -->
+    <section class="section section-deep" id="metodo">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>05 · NOSSO POSICIONAMENTO &amp; MÉTODO</span>
+            </div>
+            <h2 class="section-title">
+              Empresas diferentes exigem soluções diferentes. A inteligência está em compreender essa diferença.
+            </h2>
+          </div>
+          <p class="section-header-aside">
+            Na NORTE AI, cada projeto começa pelo entendimento de uma necessidade empresarial —
+            nunca pela imposição de uma ferramenta pronta.
+          </p>
+        </div>
+
+        <div class="method-timeline">
+          <div class="method-step reveal">
+            <div class="step-top">
+              <span class="step-index">ETAPA 01</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3>Imersão &amp; Diagnóstico</h3>
+            <p>
+              Mapeamos fluxos reais, sistemas existentes, planilhas críticas, gargalos e os
+              indicadores que realmente determinam o resultado da empresa.
+            </p>
+          </div>
+
+          <div class="method-step reveal">
+            <div class="step-top">
+              <span class="step-index">ETAPA 02</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3>Arquitetura da Solução</h3>
+            <p>
+              Desenhamos o plano técnico sob medida: quais bases integrar, o que automatizar com IA,
+              o que exige desenvolvimento próprio e quais KPIs entram no BI.
+            </p>
+          </div>
+
+          <div class="method-step reveal">
+            <div class="step-top">
+              <span class="step-index">ETAPA 03</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3>Construção &amp; Integração</h3>
+            <p>
+              Desenvolvemos sistemas, agentes inteligentes, integrações via API e painéis de gestão
+              em entregas progressivas e validadas com sua equipe.
+            </p>
+          </div>
+
+          <div class="method-step reveal">
+            <div class="step-top">
+              <span class="step-index">ETAPA 04</span>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
+            <h3>Adoção &amp; Evolução</h3>
+            <p>
+              Acompanhamos a entrada em operação, capacitamos gestores e refinamos modelos e
+              automações conforme o negócio evolui.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 06: QUEM SOMOS (SPLIT EDITORIAL + FOTO DO ESTÚDIO)
+         ========================================================= -->
+    <section class="section section-charcoal" id="quem-somos">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>06 · QUEM SOMOS · A NORTE AI</span>
+            </div>
+            <h2 class="section-title">
+              Tecnologia aplicada à resolução de desafios empresariais.
+            </h2>
+
+            <p class="body-lg">
+              A NORTE AI nasceu da paixão de seus fundadores por negócios, inovação e
+              desenvolvimento de soluções.
+            </p>
+            <p class="body-md">
+              Nosso propósito é identificar oportunidades de transformação dentro das organizações
+              e utilizar a inteligência artificial e o Business Intelligence para convertê-las em
+              soluções concretas.
+            </p>
+            <p class="body-md">
+              Atuamos na interseção entre tecnologia, gestão e estratégia, desenvolvendo soluções
+              orientadas às particularidades de cada operação.
+            </p>
+
+            <div class="about-manifesto">
+              <p>
+                Não acreditamos em tecnologia pela tecnologia.<br />
+                Acreditamos em sua aplicação inteligente para resolver problemas reais.
+              </p>
+            </div>
+
+            <div class="brand-pillars-mini">
+              <div class="mini-pillar">
+                <div class="mini-head">
+                  <span class="forest-marker" aria-hidden="true"></span>
+                  <strong>TECNOLOGIA</strong>
+                </div>
+                <p>Linguagem limpa, engenharia precisa e sistemas contemporâneos.</p>
+              </div>
+              <div class="mini-pillar">
+                <div class="mini-head">
+                  <span class="forest-marker" aria-hidden="true"></span>
+                  <strong>ESTRATÉGIA</strong>
+                </div>
+                <p>Direção, rumo e decisão sustentada por dados confiáveis.</p>
+              </div>
+              <div class="mini-pillar">
+                <div class="mini-head">
+                  <span class="forest-marker" aria-hidden="true"></span>
+                  <strong>RESULTADO</strong>
+                </div>
+                <p>Sobriedade, previsibilidade e impacto mensurável na operação.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-media reveal">
+            <div class="about-photo-frame">
+              <img
+                src="assets/about-founders-studio.jpg"
+                alt="Estrategistas da NORTE AI analisando diagramas de arquitetura de sistemas"
+              />
+              <div class="about-photo-caption">
+                <span class="forest-marker" aria-hidden="true"></span>
+                <span>INTERSEÇÃO ENTRE TECNOLOGIA, GESTÃO E ESTRATÉGIA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 07: CONVERSÃO — DIAGNÓSTICO ESTRATÉGICO INTERATIVO
+         ========================================================= -->
+    <section class="section section-conversion" id="diagnostico">
+      <div class="container">
+        <div class="conversion-grid">
+          <div class="conversion-intro reveal">
+            <div class="section-kicker">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <span>07 · O PRÓXIMO PASSO</span>
+            </div>
+            <h2 class="section-title">
+              Coloque a tecnologia a serviço da evolução da sua empresa.
+            </h2>
+            <p class="body-lg">
+              Da automação operacional ao desenvolvimento de sistemas e inteligência estratégica,
+              estruturamos uma conversa objetiva para mapear onde sua operação perde eficiência hoje
+              e qual arquitetura gera retorno mais rápido.
+            </p>
+
+            <div class="direct-contacts">
+              <div class="contact-card">
+                <span class="contact-label">REUNIÃO DE DIAGNÓSTICO</span>
+                <p>Sessão executiva de 40 minutos para entender estrutura, sistemas atuais e prioridades.</p>
+              </div>
+              <div class="contact-card">
+                <span class="contact-label">ESCOPO SOB MEDIDA</span>
+                <p>Proposta modular com arquitetura recomendada, entregas e cronograma de implantação.</p>
+              </div>
+            </div>
+
+            <div class="conversion-brand-foot">
+              <span class="signature-strip">
+                <span>NORTE AI</span>
+                <span class="dot" aria-hidden="true">·</span>
+                <span>BUSINESS INTELLIGENCE</span>
+                <span class="dot" aria-hidden="true">·</span>
+                <span>INTELIGÊNCIA APLICADA AOS NEGÓCIOS</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="diagnostic-form-card reveal">
+            <div class="form-card-head">
+              <span class="forest-marker" aria-hidden="true"></span>
+              <div>
+                <h3>Briefing de Diagnóstico Estratégico</h3>
+                <p>Selecione seu cenário atual para estruturarmos a pauta da reunião.</p>
+              </div>
+            </div>
+
+            <form id="diagnosticForm" novalidate>
+              <div class="form-group">
+                <label class="group-label">1. Qual o principal gargalo hoje?</label>
+                <div class="chip-grid" id="challengeChips">
+                  <button type="button" class="select-chip is-selected" data-value="Informações fragmentadas entre sistemas">Informações fragmentadas</button>
+                  <button type="button" class="select-chip" data-value="Processos manuais e repetitivos">Processos manuais</button>
+                  <button type="button" class="select-chip" data-value="Falta de indicadores executivos em tempo real">Falta de visibilidade / BI</button>
+                  <button type="button" class="select-chip" data-value="Necessidade de sistema interno sob medida">Sistema sob medida</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="group-label">2. Frentes de interesse (marque uma ou mais)</label>
+                <div class="chip-grid" id="frontChips">
+                  <button type="button" class="select-chip is-selected" data-value="Automação e Operações">Automação e Operações</button>
+                  <button type="button" class="select-chip" data-value="Sistemas e Desenvolvimento">Sistemas e Desenvolvimento</button>
+                  <button type="button" class="select-chip" data-value="Inteligência Gerencial (BI)">Inteligência Gerencial</button>
+                  <button type="button" class="select-chip" data-value="Inteligência Estratégica">Inteligência Estratégica</button>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="leadName">Nome completo *</label>
+                  <input id="leadName" name="name" type="text" placeholder="Ex.: Pedro Silva" required />
+                </div>
+                <div class="field">
+                  <label for="leadRole">Cargo</label>
+                  <input id="leadRole" name="role" type="text" placeholder="Ex.: Diretor de Operações" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="leadCompany">Empresa *</label>
+                  <input id="leadCompany" name="company" type="text" placeholder="Nome da organização" required />
+                </div>
+                <div class="field">
+                  <label for="leadContact">E-mail corporativo ou WhatsApp *</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="nome@empresa.com.br" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="leadNotes">Contexto breve (opcional)</label>
+                <textarea
+                  id="leadNotes"
+                  name="notes"
+                  rows="2"
+                  placeholder="Ex.: Usamos ERP + planilhas e precisamos integrar comercial e financeiro..."
+                ></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Gerar Pré-Diagnóstico &amp; Solicitar Contato
+              </button>
+            </form>
+
+            <!-- Resultado estruturado pós-envio -->
+            <div class="form-confirmation" id="formConfirmation" hidden>
+              <div class="conf-badge">
+                <span class="forest-marker" aria-hidden="true"></span>
+                <span>PRÉ-DIAGNÓSTICO ESTRUTURADO</span>
+              </div>
+              <h4 id="confHeading">Briefing registrado com sucesso.</h4>
+              <p id="confRecommendation" class="conf-rec"></p>
+              <pre class="conf-summary" id="confSummary"></pre>
+              <div class="conf-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="copyBriefBtn">Copiar Resumo do Briefing</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="resetBriefBtn">Editar Informações</button>
+              </div>
+              <span class="copy-feedback" id="copyFeedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER INSTITUCIONAL
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-lockup" aria-label="NORTE AI">
+            <svg class="brand-symbol" viewBox="0 0 339 262" fill="none" aria-hidden="true">
+              <path fill="#344B42" d="M 0.00 11.00 A 11 11 0 0 1 11.00 0.00 L 103.44 0.00 A 11 11 0 0 1 111.22 3.22 L 335.78 227.78 A 11 11 0 0 1 339.00 235.56 L 339.00 251.00 A 11 11 0 0 1 328.00 262.00 L 241.56 262.00 A 11 11 0 0 1 233.78 258.78 L 126.78 151.78 A 11 11 0 0 0 108.00 159.56 L 108.00 251.00 A 11 11 0 0 1 97.00 262.00 L 11.00 262.00 A 11 11 0 0 1 0.00 251.00 Z"/>
+              <path fill="#344B42" d="M 207.78 18.78 A 11 11 0 0 1 215.56 0.00 L 328.00 0.00 A 11 11 0 0 1 339.00 11.00 L 339.00 123.44 A 11 11 0 0 1 320.22 131.22 Z"/>
+            </svg>
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-wordmark">
+              <span class="brand-name">NORTE</span>
+              <span class="brand-descriptor">AI &amp; BUSINESS INTELLIGENCE</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Business Intelligence. Inteligência aplicada aos negócios.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <span class="footer-col-title">NAVEGAÇÃO</span>
+          <a href="#desafio">O Desafio</a>
+          <a href="#capacidades">Capacidades</a>
+          <a href="#solucoes">Soluções</a>
+          <a href="#evidencias">Cenário de IA</a>
+        </div>
+
+        <div class="footer-links-group">
+          <span class="footer-col-title">FRENTES DE ATUAÇÃO</span>
+          <a href="#solucoes">Automação e Operações</a>
+          <a href="#solucoes">Sistemas e Desenvolvimento</a>
+          <a href="#solucoes">Inteligência Gerencial</a>
+          <a href="#solucoes">Inteligência Estratégica</a>
+        </div>
+
+        <div class="footer-links-group">
+          <span class="footer-col-title">INSTITUCIONAL</span>
+          <a href="#metodo">Método de Trabalho</a>
+          <a href="#quem-somos">Quem Somos</a>
+          <a href="#diagnostico">Agendar Diagnóstico</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>NORTE · AI &amp; BUSINESS INTELLIGENCE</span>
+        <span class="signature-strip">
+          <span>TECNOLOGIA</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>ESTRATÉGIA</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>RESULTADO</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
